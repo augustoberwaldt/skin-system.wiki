@@ -1,0 +1,1 @@
+![](http://comunica.ifrs.edu.br/politica/wp-content/themes/politicadecomunicacao/img/logo-ifrs-completo.jpg)
