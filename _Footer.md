@@ -1,1 +1,1 @@
-![](http://www.eksperimenta.net/ohjur/wp-content/uploads/2017/07/Instituto_Federal_do_Rio_Grandedo_Sul.png)
+![](http://moodle.poa.ifrs.edu.br/pluginfile.php/1/theme_essential/logo/1502894802/logo%202.png)
