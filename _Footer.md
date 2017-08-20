@@ -1,1 +1,0 @@
-![](http://moodle.poa.ifrs.edu.br/pluginfile.php/1/theme_essential/logo/1502894802/logo%202.png)
