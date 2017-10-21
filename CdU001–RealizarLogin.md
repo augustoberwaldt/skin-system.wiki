@@ -8,10 +8,10 @@
 
 ## Fluxo Principal de Eventos:
 P1. Ator solicita acessa pagina de login do sistema.  
-P2. O sistema apresenta o formulario de login. ([IV001](./prototipos#iv001), [RNG001]
-P3. Ator preeche os dados de autenticação. ([IV001](./prototipos#iv001), [RNG001]
-P4. Ator submete o formulario
-P5. Sistema valida os dados de formulario
+P2. O sistema apresenta o formulario de login. ([IV001](./prototipos#iv001), [RNG001]   
+P3. Ator preeche os dados de autenticação. ([IV001](./prototipos#iv001), [RNG001]    
+P4. Ator submete o formulario.     
+P5. Sistema valida os dados de formulario.    
 
 ## Fluxos Alternativos:  
 
