@@ -18,7 +18,7 @@ P5. Sistema valida os dados de formulario.
 <a name="a1"/>    
 
 ### A1 Falha na autenticação  
-A1. Após P5, sistema verifica login invalido.
-A2  sistema redireciona para tela de login.
-A3. Sistema mostra mensagem de erro de autenticação.
+A1. Após P5, sistema verifica login invalido.    
+A2  sistema redireciona para tela de login.   
+A3. Sistema mostra mensagem de erro de autenticação.   
   
