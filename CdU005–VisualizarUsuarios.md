@@ -1,7 +1,7 @@
 # CdU001 - Realizar Login
 
 **Resumo**:  Caso de uso utilizado para visualizar os usuários do sistema, esse caso de uso  é exclusivo do administrador.  
-**Tipo**: Concreto
+**Tipo**: Concreto   
 **Atores**:  
  - *Primário*: Adminitrador
  
