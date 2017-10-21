@@ -7,4 +7,9 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Especificação Do Caso De Uso](./CdU001–EspecificacaoDoCasoDeUso)
+ - [CdU001 - Realizar Login](./CdU001–RealizarLogin)
+ - [CdU002 - Gerenciar Perfil](./CdU002–GerenciarPerfil)
+ - [CdU003 - Diagnósticar Doenças](./CdU003–DiagnosticarDoencas)
+ - [CdU004 - Gerenciar Classificadores](./CdU004–RealizarLogin)
+ - [CdU005 - Gerenciar Classificadores](./CdU005–RealizarLogin)
+ - [CdU006 - Criar conta no sistema](./CdU006–CriarContaSistema)
