@@ -11,5 +11,5 @@
  - [CdU002 - Gerenciar Perfil](./CdU002–GerenciarPerfil)
  - [CdU003 - Diagnósticar Doenças](./CdU003–DiagnosticarDoencas)
  - [CdU004 - Gerenciar Classificadores](./CdU004–RealizarLogin)
- - [CdU005 - Gerenciar Classificadores](./CdU005–RealizarLogin)
+ - [CdU005 - Visualizar Usuários](./CdU005–VisualizarUsuarios)
  - [CdU006 - Criar conta no sistema](./CdU006–CriarContaSistema)
